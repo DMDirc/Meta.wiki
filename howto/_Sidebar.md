@@ -5,5 +5,7 @@
     * [[Hide Joins And Parts|howto-hide joins and parts]]
     * [[Configure Alternative Nicknames|howto-configure alternative nicknames]]
     * [[Create A Highlight Window|howto-highlight window]]
+    * [[Hide other's Auto Away Messages|howto-hide other's auto away messages]]
+    * [[Create A Highlight Popup|howto-highlight popup]]
     * [[Use Client SSL Certificates|howto-client ssl certificates]]
     * [[Use a SOCKS Proxy|howto-socks proxy]]
