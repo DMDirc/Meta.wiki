@@ -1,0 +1,1 @@
+This page explains some of the UI features.
