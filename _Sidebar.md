@@ -1,4 +1,4 @@
-[[Home|home]]
+* [[Home|home]]
   * [[How Tos|howto]]
   * [[Actions Overview|actions]]
   * [[Notifications Overview|notifications]]
