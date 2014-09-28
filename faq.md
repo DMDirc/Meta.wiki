@@ -9,7 +9,7 @@ IRC - short for Internet Relay Chat - is a protocol which allows people to engag
 DMDirc will attempt to transcode any text it displays into the charset specified by your system. Most distributions will use a unicode character set by default, but a few default to the older 'C' character set. If your system doesn't use a unicode locale, this will probably result in unicode characters being displayed as sequences of question marks. To change your system locale, you need to set either the LANG or the LC_CTYPE environment variables to a unicode character set such as 'en_GB.UTF-8'. See this section from the Gentoo documentation (applicable to all Linux distributions) for more information.
 
 ## What do I need to run DMDirc?
-To run DMDirc, you need a copy of the Java Runtime Environment, version 6.0 or later. This can be obtained from http://www.java.com/. DMDirc should run on any operating system that the JRE can run on (including Linux, Windows, Solaris and Mac OS X).
+To run DMDirc, you need a copy of the Java Runtime Environment, version 7.0 or later. This can be obtained from http://www.java.com/. DMDirc should run on any operating system that the JRE can run on (including Linux, Windows, Solaris and Mac OS X).
 
 ##How is DMDirc different to other IRC clients?
 There are numerous features which distinguish DMDirc from other IRC clients. First of all, it's written in Java, which means it's completely cross platform - it works on Windows as well as it does on Linux. Secondly, DMDirc is free in both senses of the word - it costs no money to obtain, and the source code is freely available so people so inclined can look to see how it was made, and alter the code if they desire.
