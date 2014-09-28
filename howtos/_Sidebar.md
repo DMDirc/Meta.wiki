@@ -1,0 +1,6 @@
+* [[Automatically connect to servers|howto-automatically connect to a server]]
+* [[Automatically join channels|howto-automatically join channels]]
+* [[Hide Joins And Parts|howto-hide joins and parts]]
+* [[Configure Alternative Nicknames|howto-configure alternative nicknames]]
+* [[Use Client SSL Certificates|howto-client ssl certificates]]
+* [[Use a SOCKS Proxy|howto-socks proxy]]
