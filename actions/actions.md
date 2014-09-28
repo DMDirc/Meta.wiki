@@ -1,0 +1,1 @@
+Actions do stuf when stuff happens. See the side bar for examples.
