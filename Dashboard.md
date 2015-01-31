@@ -21,4 +21,4 @@
 # Cross-project searches
 
 * [All open pull requests](https://github.com/pulls?q=is%3Aopen+is%3Apr+user%3Admdirc)
-* [All open issues](https://github.com/pulls?q=is%3Aopen+is%3Aissue+user%3Admdirc)
+* [All open issues](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Admdirc)
